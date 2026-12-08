@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop quality products at ShopEase.">
+  <title>ShopEase | Online Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Free delivery on orders over Rs. 5,000</div>
+  <header class="header">
+    <a class="brand" href="index.html">Shop<span>Ease</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#products">Shop</a><a href="#categories">Categories</a><a href="#footer">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartButton" type="button" aria-label="Shopping cart">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE NEW SEASON COLLECTION</p>
+        <h1>Good things.<br><span>Better prices.</span></h1>
+        <p>Discover everyday essentials, modern style, and useful technology — all in one place.</p>
+        <a class="button" href="#products">Shop collection</a>
+      </div>
+      <div class="hero-art" aria-label="Decorative shopping illustration">
+        <div class="sun"></div><div class="bag">S</div><div class="floating-card">NEW<br><strong>ARRIVALS</strong></div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="section-title"><div><p class="eyebrow">BROWSE BY TYPE</p><h2>Shop categories</h2></div></div>
+      <div class="category-grid">
+        <a href="#products" class="category"><span>👕</span><strong>Fashion</strong></a>
+        <a href="#products" class="category"><span>🎧</span><strong>Electronics</strong></a>
+        <a href="#products" class="category"><span>🏠</span><strong>Home & Living</strong></a>
+        <a href="#products" class="category"><span>⌚</span><strong>Accessories</strong></a>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="section-title">
+        <div><p class="eyebrow">HAND-PICKED FOR YOU</p><h2>Popular products</h2></div>
+        <label class="sort-label">Sort by
+          <select id="sortSelect"><option value="default">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-price="2499">
+          <div class="product-art art-shirt"><span>👕</span><small>BESTSELLER</small></div>
+          <div class="product-info"><p class="category-name">Fashion</p><h3>Classic Cotton T-Shirt</h3><div class="product-bottom"><strong>Rs. 2,499</strong><button class="add-button" data-name="Classic Cotton T-Shirt" type="button">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-price="5499">
+          <div class="product-art art-headphones"><span>🎧</span><small>POPULAR</small></div>
+          <div class="product-info"><p class="category-name">Electronics</p><h3>Wireless Headphones</h3><div class="product-bottom"><strong>Rs. 5,499</strong><button class="add-button" data-name="Wireless Headphones" type="button">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-price="3299">
+          <div class="product-art art-watch"><span>⌚</span><small>NEW</small></div>
+          <div class="product-info"><p class="category-name">Accessories</p><h3>Minimal Wrist Watch</h3><div class="product-bottom"><strong>Rs. 3,299</strong><button class="add-button" data-name="Minimal Wrist Watch" type="button">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-price="4199">
+          <div class="product-art art-lamp"><span>💡</span><small>LIMITED</small></div>
+          <div class="product-info"><p class="category-name">Home & Living</p><h3>Modern Desk Lamp</h3><div class="product-bottom"><strong>Rs. 4,199</strong><button class="add-button" data-name="Modern Desk Lamp" type="button">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-price="1899">
+          <div class="product-art art-bottle"><span>🧴</span><small>DAILY PICK</small></div>
+          <div class="product-info"><p class="category-name">Lifestyle</p><h3>Reusable Water Bottle</h3><div class="product-bottom"><strong>Rs. 1,899</strong><button class="add-button" data-name="Reusable Water Bottle" type="button">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-price="6999">
+          <div class="product-art art-bag"><span>🎒</span><small>TOP RATED</small></div>
+          <div class="product-info"><p class="category-name">Fashion</p><h3>Everyday Backpack</h3><div class="product-bottom"><strong>Rs. 6,999</strong><button class="add-button" data-name="Everyday Backpack" type="button">Add to cart +</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div><p class="eyebrow">A LITTLE SOMETHING EXTRA</p><h2>Make room for<br>something great.</h2><p>Explore our collection and find your next favourite.</p></div>
+      <a class="button button-light" href="#products">Explore products</a>
+    </section>
+
+    <section class="benefits section">
+      <div><span>🚚</span><strong>Fast delivery</strong><p>Convenient delivery to your door.</p></div>
+      <div><span>🔒</span><strong>Secure shopping</strong><p>A simple and safe shopping experience.</p></div>
+      <div><span>💬</span><strong>Friendly support</strong><p>We're here when you need help.</p></div>
+    </section>
+  </main>
+
+  <footer id="footer"><a class="brand" href="#">Shop<span>Ease</span></a><p>© 2026 ShopEase. Web Technologies Lab 4 project.</p><p>Demo store — no real purchases are made.</p></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
